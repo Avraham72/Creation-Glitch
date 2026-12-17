@@ -38,8 +38,8 @@ owner's OK.
   for users sensitive to flashing light.
 
 ## Stack (same as the owner's Healing Vibes app)
-- Expo (SDK ~58) + Expo Router + TypeScript in `app/` (routes in `app/src/app/`), AsyncStorage for favorites. To be
-  built for Android with EAS on the Expo account avraham72 (GitHub user Avraham72); no EAS project yet.
+- Expo (SDK ~58) + Expo Router + TypeScript in `app/` (routes in `app/src/app/`), AsyncStorage for favorites. Built for Android
+  with EAS: Expo project avraham72/creation-glitch (ID in `app.json`), keystore kept by Expo. APK: `cd app && npx.cmd eas-cli build -p android --profile preview` (GitHub user Avraham72).
 - Browser preview: `.claude/launch.json` "app-web" (port 8092). Checks (no test suite): `cd app && npx.cmd tsc --noEmit && npx.cmd eslint src`.
 - `components/code-rain.tsx` (falling code) and `components/glitch-text.tsx` (red/cyan jitter) stop when the phone asks for reduced motion (`lib/reduce-motion.ts`).
 
