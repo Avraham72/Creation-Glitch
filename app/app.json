@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "Creation Glitch",
+    "slug": "creation-glitch",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "scheme": "creationglitch",
+    "backgroundColor": "#000000",
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.creationglitch.app" },
+    "android": { "package": "com.creationglitch.app", "predictiveBackGestureEnabled": false },
+    "plugins": [
+      "expo-router",
+      "expo-status-bar",
+      ["expo-splash-screen", { "backgroundColor": "#000000" }],
+      "expo-system-ui"
+    ],
+    "experiments": { "typedRoutes": true },
+    "owner": "avraham72"
+  }
+}

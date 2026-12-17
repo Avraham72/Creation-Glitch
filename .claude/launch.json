@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "app-web",
+      "runtimeExecutable": "npm.cmd",
+      "runtimeArgs": ["--prefix", "app", "run", "web", "--", "--port", "8092"],
+      "port": 8092
+    }
+  ]
+}
