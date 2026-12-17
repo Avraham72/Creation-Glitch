@@ -74,3 +74,24 @@ STYLE: vibrant and colorful, cinematic and dreamy, neon and iridescent light in 
 ## 14. `ein-od-milvado` – אין עוד מלבדו
 A breathtaking colorful night sky over a desert, with a Milky Way in purple, blue and gold. All the stars, the dunes and a lone person standing on a dune are connected by countless thin threads of colored light that all flow from one radiant point of pure white light in the center of the sky.
 STYLE: vibrant and colorful, cinematic and dreamy, neon and iridescent light in many colors, holographic sparkles and a few subtle digital glitch accents, rich saturated colors, high detail, 16:9, no text, no letters, no logos.
+
+---
+
+# אייקון לאפליקציה
+- ב-Flow בחר יחס **1:1** (ריבוע).
+- שם הקובץ: `icon.jpg` (או `.png`). שמור אותו בתיקייה:
+  `C:\Users\avraham\Documents\Creation Glitch\app\assets\icon\`
+- אנדרואיד חותך את האייקון לעיגול או לצורות אחרות. לכן הציור צריך להיות במרכז, עם הרבה רקע שחור מסביב.
+- אפשר ליצור כמה גרסאות ולבחור את הכי טובה כשהיא קטנה. כדי לבדוק, הקטן את התמונה על המסך עד שהיא בגודל של אייקון בטלפון.
+
+## הצעה 1 (מומלצת): העין הנסדקת
+App icon, a single big human eye in the center, seen from the front. Its iris is a swirling colorful galaxy of violet, cyan, magenta and gold. A sharp horizontal digital glitch cuts through the middle of the eye, shifting the two halves slightly apart with red and cyan color split, and a thin beam of white light shines out from the crack.
+ICON STYLE: simple bold shape that is clear at a very small size, centered, with wide empty black margins around it (the shape fills only the middle 60% of the picture), pure black background, glowing neon light, high contrast, 1:1, no text, no letters, no logos, no frame.
+
+## הצעה 2: הכדור שנסדק
+App icon, a small glowing sphere like the planet Earth in the center, with a jagged crack across it. From the crack, brilliant rainbow light and tiny green code characters pour out, as if the world is a shell and light is hiding inside.
+ICON STYLE: simple bold shape that is clear at a very small size, centered, with wide empty black margins around it (the shape fills only the middle 60% of the picture), pure black background, glowing neon light, high contrast, 1:1, no text, no letters, no logos, no frame.
+
+## הצעה 3: נקודת האור
+App icon, one radiant point of white light in the center, with a few thin threads of colored light (violet, cyan, gold, magenta) spiraling out of it, and a subtle square digital glitch pixel pattern breaking the spiral on one side.
+ICON STYLE: simple bold shape that is clear at a very small size, centered, with wide empty black margins around it (the shape fills only the middle 60% of the picture), pure black background, glowing neon light, high contrast, 1:1, no text, no letters, no logos, no frame.

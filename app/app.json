@@ -7,15 +7,38 @@
     "userInterfaceStyle": "dark",
     "scheme": "creationglitch",
     "backgroundColor": "#000000",
-    "ios": { "supportsTablet": true, "bundleIdentifier": "com.creationglitch.app" },
-    "android": { "package": "com.creationglitch.app", "predictiveBackGestureEnabled": false },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.creationglitch.app"
+    },
+    "android": {
+      "package": "com.creationglitch.app",
+      "predictiveBackGestureEnabled": false,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon/adaptive.png",
+        "backgroundColor": "#000000"
+      }
+    },
     "plugins": [
       "expo-router",
       "expo-status-bar",
-      ["expo-splash-screen", { "backgroundColor": "#000000" }],
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#000000",
+          "image": "./assets/icon/splash.png",
+          "imageWidth": 200
+        }
+      ],
       "expo-system-ui"
     ],
-    "experiments": { "typedRoutes": true },
-    "owner": "avraham72"
+    "experiments": {
+      "typedRoutes": true
+    },
+    "owner": "avraham72",
+    "icon": "./assets/icon/icon.png",
+    "web": {
+      "favicon": "./assets/icon/favicon.png"
+    }
   }
 }
