@@ -6,6 +6,18 @@
       "runtimeExecutable": "npm.cmd",
       "runtimeArgs": ["--prefix", "app", "run", "web", "--", "--port", "8092"],
       "port": 8092
+    },
+    {
+      "name": "pwa-dev",
+      "runtimeExecutable": "npm.cmd",
+      "runtimeArgs": ["--prefix", "web", "run", "dev"],
+      "port": 8093
+    },
+    {
+      "name": "pwa-preview",
+      "runtimeExecutable": "npm.cmd",
+      "runtimeArgs": ["--prefix", "web", "run", "preview"],
+      "port": 8094
     }
   ]
 }

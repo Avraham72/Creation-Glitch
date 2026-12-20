@@ -40,6 +40,7 @@ owner's OK.
 ## Stack (same as the owner's Healing Vibes app)
 - Expo (SDK ~58) + Expo Router + TypeScript in `app/` (routes in `app/src/app/`), AsyncStorage for favorites. Built for Android
   with EAS: Expo project avraham72/creation-glitch (ID in `app.json`), keystore kept by Expo. APK: `cd app && npx.cmd eas-cli build -p android --profile preview` (GitHub user Avraham72).
+- Web version (PWA, owner 20/12/2026): `web/` = Vite + React + react-router (HashRouter, `base: './'`) + vite-plugin-pwa (works offline, can be installed). It imports the content straight from `app/src/content` (one source of truth; a small plugin in `web/vite.config.ts` turns media.ts's `require()` pictures into imports), so a new item shows in both. Screens and CSS in `web/src` mirror the app's screens; keep the two in step. Icons: `cd web && npm.cmd run icons` (from `app/assets/icon`). Check: `cd web && npm.cmd run build`. Preview: launch.json "pwa-preview" (built, with service worker, port 8094) or "pwa-dev" (8093). Published by `.github/workflows/pages.yml` on every push to main that touches web/ or the content (GitHub Pages source: "GitHub Actions").
 - Browser preview: `.claude/launch.json` "app-web" (port 8092). Checks (no test suite): `cd app && npx.cmd tsc --noEmit && npx.cmd eslint src`.
 - `components/code-rain.tsx` (falling code) and `components/glitch-text.tsx` (red/cyan jitter) stop when the phone asks for reduced motion (`lib/reduce-motion.ts`).
 
